@@ -5,6 +5,7 @@ Gene Reference folder contains 4 file:
 * 3UTR.bed : BED6 file 3'UTR coordinates 
 
 These files can be downloaded from UCSC Table Browser (https://genome.ucsc.edu/cgi-bin/hgTables).
+
 User must check that gene names have to be the same in all 4 files.
 
 If you encounter any issue in custom gene reference creation, ask us to create a new one.
